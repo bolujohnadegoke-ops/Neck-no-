@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <title>The Town Where No Makes Your Neck Grow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">CODED ANIMATED SHORT</p>
+        <h1>The Town Where “No” Makes Your Neck Grow</h1>
+      </div>
+      <span class="pill">9:16 · Story preview</span>
+    </header>
+
+    <section class="stage-wrap" aria-label="Animated video">
+      <canvas id="screen" width="720" height="1280" aria-label="Animated story scene"></canvas>
+      <div class="scene-label" id="sceneLabel">SCENE 1 · THE RULE</div>
+      <div class="caption" id="caption" aria-live="polite"></div>
+      <div class="loading" id="loading">Preparing animation…</div>
+    </section>
+
+    <section class="controls">
+      <div class="progress-track"><div id="progress"></div></div>
+      <div class="control-row">
+        <button id="playBtn" class="primary">▶ Play story</button>
+        <button id="restartBtn">↺ Restart</button>
+        <button id="voiceBtn" aria-pressed="false">🔊 Voice: on</button>
+        <button id="fullBtn">⛶ Fullscreen</button>
+      </div>
+      <div class="time-row">
+        <span id="timeNow">00:00</span>
+        <span id="timeTotal">00:48</span>
+      </div>
+      <p class="hint">Tip: Tap Play story. For narration, allow your browser to speak. The animation and captions work without voice.</p>
+    </section>
+
+    <footer>Original coded interpretation based on your story · Replace or customize the scenes in <code>script.js</code>.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
